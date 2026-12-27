@@ -178,4 +178,17 @@ Commande : `uv run pytest tests/test_recording.py tests/test_capture_protocol.py
 
 Résultat : 15 tests réussis (7 dans `test_recording.py`, 8 dans `test_capture_protocol.py`), 0 échec, en 1,81 s.
 
-Test avec la carte : *[à compléter : interrogation du firmware pendant que le moniteur série occupe le port, puis `capture info` après fermeture du moniteur]*
+Test avec la carte : moniteur série d'Arduino IDE ouvert sur COM7 (115200 baud), `uv run python -m tinyml2027.capture info` échoue, car le port est occupé :
+
+​```
+ERREUR : impossible d'ouvrir COM7 : could not open port 'COM7': PermissionError(13, 'Accès refusé.', None, 5)
+Le port est-il déjà ouvert (moniteur série, IDE, notebook) ?
+​```
+
+Après fermeture du moniteur, la même commande répond de nouveau :
+
+​```
+COM7 : INFO firmware=imu_capture 0.1.0 board_revision=original imu=LSM9DS1 odr_nominal_hz=119.00
+​```
+
+Un port série ne peut être utilisé que par un seul programme à la fois. L'outil signale l'erreur clairement au lieu de la masquer, et il suffit de fermer le moniteur pour retrouver la carte.
