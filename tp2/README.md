@@ -13,10 +13,6 @@ Reconnaissance des trois gestes du TP1 (`stationary`, `periodic`, `impact`) à p
 ```
 $ cd /c/TinyML2027-main
 $ uv run python -c "import tinyml2027, tensorflow as tf; print('TensorFlow', tf.__version__)"
-WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1798418101.359610   28804 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
-WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1798418108.887054   28804 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
 TensorFlow 2.21.0
 
 ```
