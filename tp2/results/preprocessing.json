@@ -1,0 +1,42 @@
+{
+  "contract": "docs/DATA_CONTRACT.md v0.3",
+  "window": {
+    "n": 256,
+    "hop": 128,
+    "axis": "ax_g",
+    "band_hz": [
+      0.5,
+      10.0
+    ]
+  },
+  "inputs": [
+    "log10(rms_g + 1e-6)",
+    "crest_factor",
+    "dominant_hz",
+    "log10(band_power_g2 + 1e-12)"
+  ],
+  "log_eps": {
+    "rms_g": 1e-06,
+    "band_power_g2": 1e-12
+  },
+  "standardize": {
+    "mean": [
+      -2.1751713040538347,
+      5.7252776292105265,
+      5.103307832663156,
+      -5.224599558897542
+    ],
+    "std": [
+      0.6803949301462635,
+      2.8559919104795606,
+      3.1526089004689766,
+      1.5422025904941927
+    ]
+  },
+  "fitted_on_sessions": [
+    "s01",
+    "s02",
+    "s03",
+    "s04"
+  ]
+}
