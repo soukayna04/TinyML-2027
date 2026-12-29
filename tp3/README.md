@@ -1,6 +1,6 @@
 # TP3 — Quantification INT8 et déploiement sur la Nano
 
-Ce TP transforme le réseau 4-8-3 du TP2 en modèle INT8, vérifie que ses décisions restent les mêmes, puis le fait tourner sur la carte. Tout a été fait le 29 décembre 2026, sur Windows avec Git Bash, depuis `C:\TinyML2027-main`.
+Ce TP transforme le réseau 4-8-3 du TP2 en modèle INT8, vérifie que ses décisions restent les mêmes, puis le fait tourner sur la carte. Tout a été fait avec Git Bash, depuis `C:\TinyML2027-main`.
 
 ## Matériel et versions
 
