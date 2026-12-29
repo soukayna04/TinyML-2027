@@ -1,0 +1,22 @@
+LIVE debut (premiere classification apres 256 mesures, ~2,2 s)
+LIVE impact stationary=0.00 periodic=0.00 impact=1.00 | rms=0.0018 crest=11.24 dom=6.97Hz fs=119.0 feat_us=633 invoke_us=107
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0203 crest=5.08 dom=9.74Hz fs=118.7 feat_us=662 invoke_us=107
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0285 crest=3.81 dom=3.25Hz fs=118.7 feat_us=632 invoke_us=91
+LIVE fenetre_invalide (lacune ou temps non croissant) : ignoree
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0280 crest=3.61 dom=1.39Hz fs=119.0 feat_us=630 invoke_us=119
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0273 crest=3.65 dom=3.71Hz fs=118.7 feat_us=630 invoke_us=91
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0260 crest=4.29 dom=3.25Hz fs=118.9 feat_us=630 invoke_us=118
+LIVE fenetre_invalide (lacune ou temps non croissant) : ignoree
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0320 crest=3.71 dom=8.83Hz fs=119.0 feat_us=643 invoke_us=108
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0351 crest=3.96 dom=8.81Hz fs=118.7 feat_us=632 invoke_us=91
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0352 crest=4.29 dom=8.35Hz fs=118.8 feat_us=660 invoke_us=91
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0352 crest=4.36 dom=1.86Hz fs=118.8 feat_us=632 invoke_us=91
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0365 crest=3.25 dom=7.42Hz fs=118.8 feat_us=659 invoke_us=91
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0382 crest=4.22 dom=4.64Hz fs=118.8 feat_us=632 invoke_us=119
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0396 crest=4.01 dom=6.96Hz fs=118.8 feat_us=644 invoke_us=91
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0417 crest=3.11 dom=7.89Hz fs=118.8 feat_us=632 invoke_us=118
+LIVE periodic stationary=0.00 periodic=1.00 impact=0.00 | rms=0.0469 crest=4.66 dom=4.64Hz fs=118.8 feat_us=632 invoke_us=91
+# geste=periodic secondes=20.0 port=COM7
+décisions : 15, correctes : 14 (0.93)
+classes prédites : {'impact': 1, 'periodic': 14}
+feat_us max 662, invoke_us max 119

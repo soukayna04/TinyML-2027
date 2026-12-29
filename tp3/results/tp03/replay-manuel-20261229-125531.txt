@@ -1,0 +1,17 @@
+# firmware=infer_nano 0.1.0 board_revision=original imu=LSM9DS1
+# model_version=motion-v1
+# model_sha256=e52cc45ea6b82f2c5a16a7d89eb3c4e554bffcccb86daa75c0c9062ebe0e6c93
+# model_bytes=2176 arena_size=4096 arena_used=788
+# commandes : R = replay des golden vectors, L = live marche/arret
+REPLAY debut
+nom,rms,crest,dominant_hz,band_power,features,xq,yq,classe,attendu,feat_us,invoke_us,statut
+s05_stationary_t01@0,0.0005242,2.95237,5.5690,0.000000041,OK,0lsb,0lsb,stationary,stationary,667,91,OK
+s05_stationary_t01@1024,0.0004892,2.97684,7.8911,0.000000042,OK,0lsb,0lsb,stationary,stationary,665,119,OK
+s05_periodic_t01@0,0.0470034,2.85648,6.4990,0.000257245,OK,0lsb,0lsb,periodic,periodic,650,91,OK
+s05_periodic_t01@1024,0.0529026,5.49621,2.3209,0.000288953,OK,0lsb,0lsb,periodic,periodic,665,91,OK
+s05_impact_t01@0,0.0126767,10.93752,6.9661,0.000001415,OK,0lsb,0lsb,impact,impact,665,91,OK
+s05_impact_t01@1024,0.0263745,12.57463,6.9648,0.000007583,OK,0lsb,0lsb,impact,impact,618,91,OK
+synthetique_constante,0.0000000,0.00000,0.0000,0.000000000,OK,0lsb,0lsb,stationary,stationary,202,91,OK
+synthetique_sinus_2hz,0.0709667,1.50018,1.8169,0.004999634,OK,0lsb,0lsb,periodic,periodic,622,91,OK
+REPLAY RESUME n=8 ok=8 feat_us_max=667 invoke_us_max=119
+REPLAY STATUT OK

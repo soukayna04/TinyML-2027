@@ -1,0 +1,22 @@
+LIVE debut (premiere classification apres 256 mesures, ~2,2 s)
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=3.54 dom=9.76Hz fs=119.0 feat_us=659 invoke_us=91
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=2.70 dom=6.50Hz fs=118.8 feat_us=660 invoke_us=91
+LIVE fenetre_invalide (lacune ou temps non croissant) : ignoree
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=2.64 dom=6.51Hz fs=119.1 feat_us=612 invoke_us=91
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=2.78 dom=0.93Hz fs=118.8 feat_us=653 invoke_us=91
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=2.64 dom=6.04Hz fs=118.9 feat_us=617 invoke_us=90
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=2.74 dom=5.10Hz fs=118.8 feat_us=659 invoke_us=91
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=2.84 dom=1.86Hz fs=118.8 feat_us=655 invoke_us=91
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=3.74 dom=0.93Hz fs=118.8 feat_us=612 invoke_us=91
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=3.45 dom=7.42Hz fs=118.8 feat_us=660 invoke_us=91
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=2.99 dom=5.10Hz fs=118.8 feat_us=661 invoke_us=90
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=3.20 dom=2.78Hz fs=118.8 feat_us=658 invoke_us=91
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=2.59 dom=8.82Hz fs=118.8 feat_us=616 invoke_us=91
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=3.85 dom=7.89Hz fs=118.8 feat_us=661 invoke_us=90
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=3.98 dom=3.25Hz fs=118.8 feat_us=633 invoke_us=91
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=3.28 dom=5.57Hz fs=118.8 feat_us=615 invoke_us=118
+LIVE stationary stationary=1.00 periodic=0.00 impact=0.00 | rms=0.0005 crest=3.27 dom=9.75Hz fs=118.8 feat_us=642 invoke_us=108
+# geste=stationary secondes=20.0 port=COM7
+décisions : 16, correctes : 16 (1.00)
+classes prédites : {'stationary': 16}
+feat_us max 661, invoke_us max 118
