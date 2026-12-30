@@ -1,0 +1,51 @@
+# firmware=inference_vibrations 1.0 board_revision=original imu=LSM9DS1
+# model_sha256=db2aad25e32149fc9746bc56b60f6ab2379725719fe91e686a996408a869c502
+# model_bytes=1992 arena_size=4096 arena_used=768
+# commandes : R = replay des vecteurs de reference, L = direct pause/reprise
+REPLAY debut
+nom,rms_g,crest,kurtosis,features,ecart_proba_max,classe,attendu,feat_us,invoke_us,statut
+repos_0,0.000833,1.9685,2.4400,OK,0.000000,repos,repos,6973,123,OK
+repos_1,0.000831,1.7961,2.4630,OK,0.000000,repos,repos,7063,123,OK
+choc_2,0.009161,4.4758,10.5003,OK,0.000000,choc,choc,6971,124,OK
+choc_3,0.017663,9.8479,79.9222,OK,0.000000,choc,choc,7010,142,OK
+vibration_telephone_4,0.023462,2.3645,2.2369,OK,0.000000,vibration_telephone,vibration_telephone,6938,125,OK
+vibration_telephone_5,0.028448,2.1488,1.9159,OK,0.000000,vibration_telephone,vibration_telephone,6973,125,OK
+REPLAY RESUME n=6 ok=6 feat_us_max=7063 invoke_us_max=142
+REPLAY STATUT OK
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0011 crest=2.34 kurt=3.23 fs=119.4 feat_us=7016 invoke_us=150
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0010 crest=2.16 kurt=3.89 fs=119.7 feat_us=7059 invoke_us=123
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0010 crest=2.22 kurt=4.38 fs=118.9 feat_us=6981 invoke_us=124
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0009 crest=2.15 kurt=3.56 fs=119.6 feat_us=6996 invoke_us=152
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0009 crest=2.03 kurt=2.86 fs=119.6 feat_us=7005 invoke_us=141
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0009 crest=2.34 kurt=3.84 fs=119.7 feat_us=7028 invoke_us=123
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0009 crest=2.30 kurt=3.54 fs=119.7 feat_us=6983 invoke_us=152
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0009 crest=2.10 kurt=3.00 fs=119.6 feat_us=6993 invoke_us=123
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0009 crest=2.04 kurt=2.54 fs=118.8 feat_us=6984 invoke_us=123
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0009 crest=2.06 kurt=3.03 fs=119.7 feat_us=7035 invoke_us=123
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0009 crest=2.19 kurt=3.35 fs=119.7 feat_us=7000 invoke_us=123
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0009 crest=2.37 kurt=4.64 fs=119.6 feat_us=6955 invoke_us=123
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0009 crest=2.53 kurt=4.51 fs=118.8 feat_us=6954 invoke_us=123
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0010 crest=2.79 kurt=6.75 fs=118.8 feat_us=6980 invoke_us=123
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0009 crest=2.66 kurt=5.70 fs=118.8 feat_us=6953 invoke_us=124
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0010 crest=2.45 kurt=4.24 fs=118.9 feat_us=7070 invoke_us=123
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0010 crest=2.13 kurt=3.02 fs=119.7 feat_us=6963 invoke_us=124
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0010 crest=2.05 kurt=3.23 fs=118.7 feat_us=6988 invoke_us=123
+LIVE fenetre_invalide (mesure perdue) : ignoree
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0010 crest=2.24 kurt=3.52 fs=119.7 feat_us=6970 invoke_us=123
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0010 crest=2.25 kurt=3.65 fs=118.9 feat_us=6966 invoke_us=123
+LIVE fenetre_invalide (mesure perdue) : ignoree

@@ -1,0 +1,51 @@
+# firmware=inference_vibrations 1.0 board_revision=original imu=LSM9DS1
+# model_sha256=db2aad25e32149fc9746bc56b60f6ab2379725719fe91e686a996408a869c502
+# model_bytes=1992 arena_size=4096 arena_used=768
+# commandes : R = replay des vecteurs de reference, L = direct pause/reprise
+REPLAY debut
+nom,rms_g,crest,kurtosis,features,ecart_proba_max,classe,attendu,feat_us,invoke_us,statut
+repos_0,0.000833,1.9685,2.4400,OK,0.000000,repos,repos,494,123,OK
+repos_1,0.000831,1.7961,2.4630,OK,0.000000,repos,repos,462,123,OK
+choc_2,0.009161,4.4758,10.5003,OK,0.000001,choc,choc,467,123,OK
+choc_3,0.017663,9.8479,79.9222,OK,0.000000,choc,choc,505,141,OK
+vibration_telephone_4,0.023462,2.3645,2.2369,OK,0.000000,vibration_telephone,vibration_telephone,463,125,OK
+vibration_telephone_5,0.028448,2.1488,1.9159,OK,0.000000,vibration_telephone,vibration_telephone,495,125,OK
+REPLAY RESUME n=6 ok=6 feat_us_max=505 invoke_us_max=141
+REPLAY STATUT OK
+LIVE repos (incertain) repos=0.53 choc=0.24 vibration_telephone=0.24 | rms=0.0035 crest=2.70 kurt=3.75 fs=118.7 feat_us=479 invoke_us=123
+LIVE repos repos=0.95 choc=0.05 vibration_telephone=0.00 | rms=0.0021 crest=2.73 kurt=4.38 fs=118.8 feat_us=461 invoke_us=141
+LIVE repos repos=1.00 choc=0.00 vibration_telephone=0.00 | rms=0.0015 crest=2.14 kurt=2.89 fs=118.7 feat_us=458 invoke_us=123
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0288 crest=8.86 kurt=56.30 fs=118.8 feat_us=457 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0289 crest=8.81 kurt=57.24 fs=118.8 feat_us=457 invoke_us=142
+LIVE choc repos=0.00 choc=0.99 vibration_telephone=0.01 | rms=0.0194 crest=6.31 kurt=30.52 fs=118.7 feat_us=458 invoke_us=152
+LIVE choc repos=0.00 choc=0.99 vibration_telephone=0.01 | rms=0.0196 crest=6.24 kurt=30.11 fs=118.8 feat_us=462 invoke_us=124
+LIVE choc repos=0.00 choc=0.99 vibration_telephone=0.01 | rms=0.0204 crest=8.92 kurt=59.83 fs=118.8 feat_us=462 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0224 crest=8.15 kurt=44.87 fs=118.8 feat_us=448 invoke_us=124
+LIVE choc (incertain) repos=0.00 choc=0.53 vibration_telephone=0.47 | rms=0.0102 crest=4.80 kurt=14.59 fs=118.8 feat_us=462 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0232 crest=7.85 kurt=40.67 fs=118.8 feat_us=457 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0232 crest=7.84 kurt=41.20 fs=118.8 feat_us=460 invoke_us=142
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0284 crest=7.99 kurt=46.09 fs=118.8 feat_us=448 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0284 crest=8.01 kurt=45.70 fs=118.8 feat_us=457 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0207 crest=6.15 kurt=24.14 fs=118.8 feat_us=454 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0209 crest=6.10 kurt=24.44 fs=118.9 feat_us=453 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0316 crest=8.18 kurt=46.09 fs=118.8 feat_us=485 invoke_us=123
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0317 crest=8.16 kurt=46.23 fs=118.8 feat_us=434 invoke_us=141
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0275 crest=7.74 kurt=37.34 fs=118.9 feat_us=448 invoke_us=123
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0277 crest=7.68 kurt=36.77 fs=118.9 feat_us=447 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0263 crest=7.58 kurt=40.29 fs=118.9 feat_us=457 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0280 crest=7.13 kurt=34.08 fs=118.8 feat_us=457 invoke_us=123
+LIVE vibration_telephone repos=0.00 choc=0.34 vibration_telephone=0.66 | rms=0.0110 crest=4.16 kurt=9.14 fs=118.9 feat_us=438 invoke_us=143
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0181 crest=6.62 kurt=26.29 fs=118.8 feat_us=464 invoke_us=123
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0189 crest=6.32 kurt=22.76 fs=118.9 feat_us=480 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0300 crest=8.88 kurt=62.31 fs=118.8 feat_us=448 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0293 crest=9.09 kurt=64.43 fs=118.9 feat_us=448 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0226 crest=7.77 kurt=39.89 fs=118.9 feat_us=477 invoke_us=123
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0225 crest=7.79 kurt=39.37 fs=118.8 feat_us=430 invoke_us=143
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0259 crest=6.89 kurt=36.34 fs=118.8 feat_us=448 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0260 crest=6.88 kurt=36.38 fs=118.8 feat_us=475 invoke_us=123
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0304 crest=7.98 kurt=42.01 fs=118.7 feat_us=430 invoke_us=141
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0304 crest=7.98 kurt=41.88 fs=118.8 feat_us=477 invoke_us=124
+LIVE choc repos=0.00 choc=0.83 vibration_telephone=0.17 | rms=0.0133 crest=5.89 kurt=28.23 fs=118.7 feat_us=480 invoke_us=123
+LIVE choc repos=0.00 choc=0.81 vibration_telephone=0.19 | rms=0.0136 crest=5.79 kurt=27.64 fs=118.8 feat_us=430 invoke_us=124
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0284 crest=6.90 kurt=32.40 fs=118.8 feat_us=429 invoke_us=141
+LIVE choc repos=0.00 choc=1.00 vibration_telephone=0.00 | rms=0.0282 crest=6.93 kurt=32.35 fs=118.8 feat_us=475 invoke_us=124

@@ -1,0 +1,40 @@
+{
+  "classes": [
+    "repos",
+    "choc",
+    "vibration_telephone"
+  ],
+  "N": 128,
+  "hop": 64,
+  "mean": [
+    -2.191810322832261,
+    4.054250278176786,
+    15.259370092810633
+  ],
+  "std": [
+    0.5842668377283406,
+    2.4452773259198004,
+    18.903508212289026
+  ],
+  "features": [
+    "log10(rms_g + 1e-6)",
+    "crest",
+    "kurtosis"
+  ],
+  "model_sha256": "db2aad25e32149fc9746bc56b60f6ab2379725719fe91e686a996408a869c502",
+  "model_bytes": 1992,
+  "seances_train": [
+    1,
+    2,
+    3
+  ],
+  "seances_val": [
+    4
+  ],
+  "seances_test": [
+    5
+  ],
+  "test_accuracy": 1.0,
+  "test_macro_f1": 1.0,
+  "tensorflow": "2.21.0"
+}
